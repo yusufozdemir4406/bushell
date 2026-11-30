@@ -1,0 +1,7 @@
+bushell_bin
+/bushell
+*.o
+*.out
+.vscode/
+.DS_Store
+Thumbs.db
